@@ -1,0 +1,15 @@
+{
+  "test_accuracy": 0.9489,
+  "cv_mean": 0.9411,
+  "cv_std": 0.003,
+  "n_samples": 4600,
+  "n_classes": 23,
+  "features": [
+    "avg_r",
+    "avg_g",
+    "avg_b",
+    "avg_h",
+    "avg_s",
+    "avg_v"
+  ]
+}

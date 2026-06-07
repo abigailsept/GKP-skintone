@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gkp-lavender: #B8ACEF;
+  --color-gkp-soft: #A99AE8;
+  --color-gkp-deep: #7D6BE8;
+  --color-gkp-pale: #D9D2FF;
+  --color-gkp-accent: #8B7FF5;
+  --color-gkp-light: #F7F7F9;
+  --color-gkp-success: #6FCF97;
+  --color-gkp-warning: #F2C94C;
+  --color-gkp-error: #EB5757;
+  --color-gkp-text: #2D2A3E;
+  --color-gkp-muted: #6B6780;
+  --color-dark-bg: #1A1625;
+  --color-dark-card: #252033;
+  --color-dark-text: #F0EDFF;
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-[family-name:var(--font-body)] antialiased text-gkp-text;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .gradient-gkp {
+    background: linear-gradient(135deg, #B8ACEF 0%, #7D6BE8 100%);
+  }
+
+  .gradient-hero {
+    background: linear-gradient(135deg, #F7F7F9 0%, #EDE9FF 40%, #D9D2FF 100%);
+  }
+
+  .dark .gradient-hero {
+    background: linear-gradient(135deg, #1A1625 0%, #252033 50%, #2E2640 100%);
+  }
+
+  .glass-card {
+    @apply rounded-2xl border border-gkp-pale/60 bg-white shadow-[0_4px_24px_rgba(125,107,232,0.08)] backdrop-blur-sm;
+  }
+
+  .dark .glass-card {
+    @apply border-gkp-deep/30 bg-dark-card/95 shadow-[0_4px_24px_rgba(0,0,0,0.3)];
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-gkp-lavender to-gkp-deep px-6 py-3 font-medium text-white shadow-[0_4px_14px_rgba(125,107,232,0.35)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_6px_20px_rgba(125,107,232,0.45)] active:translate-y-0 disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:translate-y-0;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border-2 border-gkp-soft/40 bg-white px-6 py-3 font-medium text-gkp-deep transition-all duration-200 hover:border-gkp-deep hover:bg-gkp-pale/30 dark:bg-dark-card dark:text-gkp-pale dark:hover:bg-gkp-deep/20;
+  }
+
+  .text-gradient-gkp {
+    @apply bg-gradient-to-r from-gkp-soft to-gkp-deep bg-clip-text text-transparent;
+  }
+}
+
+@keyframes loading {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(200%); }
+}

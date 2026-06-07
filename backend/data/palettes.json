@@ -1,0 +1,76 @@
+{
+  "blush": {
+    "Fair to Light": [
+      {"name": "Baby Pink", "hex": "#F8C8DC"},
+      {"name": "Soft Rose", "hex": "#E8A0B0"},
+      {"name": "Dusty Pink", "hex": "#D4A0A8"},
+      {"name": "Peach Pink", "hex": "#F5C4B8"},
+      {"name": "Cool Mauve", "hex": "#C8A0B0"}
+    ],
+    "Light to Medium": [
+      {"name": "Peach", "hex": "#F5B895"},
+      {"name": "Coral Pink", "hex": "#F08080"},
+      {"name": "Apricot", "hex": "#F0B878"},
+      {"name": "Warm Rose", "hex": "#D87888"},
+      {"name": "Nude Pink", "hex": "#D8A8A0"}
+    ],
+    "Medium": [
+      {"name": "Terracotta Rose", "hex": "#C87868"},
+      {"name": "Cinnamon Peach", "hex": "#C88860"},
+      {"name": "Burnt Coral", "hex": "#C06050"},
+      {"name": "Warm Mauve", "hex": "#A87078"},
+      {"name": "Spiced Nude", "hex": "#B88878"}
+    ],
+    "Tan": [
+      {"name": "Brick Rose", "hex": "#A85048"},
+      {"name": "Warm Berry", "hex": "#904858"},
+      {"name": "Burnt Apricot", "hex": "#B86840"},
+      {"name": "Copper Peach", "hex": "#C07048"},
+      {"name": "Deep Coral", "hex": "#A84840"}
+    ],
+    "Deep": [
+      {"name": "Berry", "hex": "#803848"},
+      {"name": "Raisin", "hex": "#683040"},
+      {"name": "Plum", "hex": "#582838"},
+      {"name": "Rich Terracotta", "hex": "#904030"},
+      {"name": "Wine Red", "hex": "#702838"}
+    ]
+  },
+  "eyeshadow": {
+    "Fair to Light": [
+      {"name": "Champagne", "hex": "#E8D8C0"},
+      {"name": "Taupe", "hex": "#B8A898"},
+      {"name": "Soft Brown", "hex": "#A89078"},
+      {"name": "Rose Gold", "hex": "#C8A088"},
+      {"name": "Mauve", "hex": "#A88898"}
+    ],
+    "Light to Medium": [
+      {"name": "Gold", "hex": "#D4A850"},
+      {"name": "Bronze", "hex": "#B88850"},
+      {"name": "Peach", "hex": "#D8A878"},
+      {"name": "Warm Brown", "hex": "#987050"},
+      {"name": "Copper", "hex": "#B87040"}
+    ],
+    "Medium": [
+      {"name": "Chocolate Brown", "hex": "#684830"},
+      {"name": "Olive", "hex": "#686840"},
+      {"name": "Bronze", "hex": "#A07840"},
+      {"name": "Cinnamon", "hex": "#906040"},
+      {"name": "Antique Gold", "hex": "#B89848"}
+    ],
+    "Tan": [
+      {"name": "Copper", "hex": "#A86030"},
+      {"name": "Burnished Gold", "hex": "#B88830"},
+      {"name": "Espresso Brown", "hex": "#483020"},
+      {"name": "Burgundy", "hex": "#602830"},
+      {"name": "Deep Bronze", "hex": "#785028"}
+    ],
+    "Deep": [
+      {"name": "Plum", "hex": "#482838"},
+      {"name": "Deep Gold", "hex": "#A07828"},
+      {"name": "Eggplant", "hex": "#382028"},
+      {"name": "Espresso", "hex": "#281810"},
+      {"name": "Metallic Bronze", "hex": "#604020"}
+    ]
+  }
+}
